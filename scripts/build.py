@@ -256,8 +256,8 @@ def hero(theme: str, data: dict) -> str:
     s.frame()
     label(s, 36, 52, "Software engineer  ·  Frankfurt am Main, Germany", size=11)
     s.text(33, 116, "Uzair Zia Qureshi", "uz-display", 52, t["ink"], tracking=-1.2)
-    s.text(36, 154, "I build Flutter apps and full-stack web products,", "uz-sans", 17, t["ink2"])
-    s.text(36, 178, "and I study how to make software that stays correct.", "uz-sans", 17, t["ink2"])
+    s.text(36, 154, "I build Flutter apps and web stuff. At university,", "uz-sans", 17, t["ink2"])
+    s.text(36, 178, "I learn how to make software that doesn't break.", "uz-sans", 17, t["ink2"])
 
     # Status lines.
     s.add(f'<circle class="uz-ring" cx="42" cy="229" r="4" fill="none" stroke="{t["accent"]}"/>')
@@ -302,10 +302,10 @@ def hero(theme: str, data: dict) -> str:
 
 
 NOW = [
-    ("Work", "Abacus Neo", "Werkstudent developer. Python, AI and automation.", "since Sep 2026"),
-    ("Study", "Frankfurt UAS", "MSc High Integrity Systems. Verification and safety.", "since Apr 2025"),
-    ("Building", "Micro Pharma", "Invoicing dashboard and a field app for sales reps.", "since Nov 2026"),
-    ("Learning", "German", "B1 today. The goal is B2 by the end of 2027.", "every day"),
+    ("Work", "Abacus Neo", "Werkstudent. I automate things with Python and AI.", "since Sep 2026"),
+    ("Study", "Frankfurt UAS", "MSc High Integrity Systems. Software that isn't allowed to fail.", "since Apr 2025"),
+    ("Building", "Micro Pharma", "An invoicing dashboard and a field app for my dad's company.", "since Nov 2026"),
+    ("Learning", "German", "B1 today, B2 by the end of 2027. Der, die and das are still winning.", "every day"),
 ]
 
 
@@ -347,7 +347,7 @@ PROJECTS = [
     },
     {
         "slug": "contextshift", "name": "ContextShift", "kind": "Flutter app · open source",
-        "about": "An offline-first life OS that runs Google's Gemma model on the phone. There is no server, and the data stays in a local database.",
+        "about": "An offline-first life OS that runs Google's Gemma model on your phone. No server, no cloud, and your data never leaves the device.",
         "facts": ["On-device inference with flutter_gemma", "Typed local storage with Drift"],
         "stack": [("flutter", "Flutter"), ("dart", "Dart"), ("sqlite", "SQLite"), ("google", "Gemma")],
     },
@@ -479,8 +479,8 @@ def activity(theme: str, data: dict) -> str:
 
 
 TIMELINE = [
-    ("2022", "First Flutter app", "A point-of-sale app"),
-    ("Jul 2023", "BSc final-year project", "MicroSync, for my father's pharma company"),
+    ("2022", "First Flutter app", "A point-of-sale app. It worked!"),
+    ("Jul 2023", "BSc final-year project", "MicroSync, for my dad's pharma company"),
     ("2024", "Flutter in depth", "BLoC, GetX, REST and the Gemini API"),
     ("Apr 2025", "MSc in Frankfurt", "High Integrity Systems at Frankfurt UAS"),
     ("Nov 2025", "CI/CD and Docker", "GitHub Actions for Python, Go and JS"),

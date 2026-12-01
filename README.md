@@ -1,14 +1,14 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Uzair Zia Qureshi. Software engineer in Frankfurt am Main. Werkstudent software developer at Abacus Neo, MSc High Integrity Systems at Frankfurt University of Applied Sciences." width="100%"></picture>
 
-I started with Flutter in 2022. My first real product was MicroSync, a field app for my father's pharmaceutical company. It was also my bachelor's project. Since then I have moved into full-stack web work with Next.js, Supabase and PostgreSQL.
+Hi, I'm Uzair. I started with Flutter in 2022 and haven't stopped since. My first real product was MicroSync, a field app for my dad's pharmaceutical company. It was also my bachelor's project, so one app did two jobs. These days I also build full-stack web apps with Next.js, Supabase and PostgreSQL.
 
-Today I work as a Werkstudent at Abacus Neo on Python, AI and automation. I also study High Integrity Systems in Frankfurt. That degree is about software that must not fail. It changed how I build: small modules, tests at the edges and checks that run on every commit.
+Right now I'm a Werkstudent at Abacus Neo, where I work on Python, AI and automation. I'm also doing a master's in High Integrity Systems in Frankfurt. It's basically a degree in software that isn't allowed to fail. It changed how I code. My modules got smaller, my tests got pickier, and every commit now has to pass the checks.
 
-### Now
+### What I'm up to
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><img src="assets/now-light.svg" alt="Now. Work: Werkstudent developer at Abacus Neo, Python, AI and automation, since September 2026. Study: MSc High Integrity Systems at Frankfurt UAS, since April 2025. Building: Micro Pharma, an invoicing dashboard and a field app, since November 2026. Learning: German, B1 today, B2 by the end of 2027." width="100%"></picture>
 
-### Selected work
+### Things I've built
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-micro-pharma-dark.svg"><img src="assets/card-micro-pharma-light.svg" alt="Micro Pharma: admin dashboard that replaces a VB6 invoicing system. Next.js, TypeScript, Supabase, Drizzle, Docker." width="49%"></picture>
@@ -19,13 +19,13 @@ Today I work as a Werkstudent at Abacus Neo on Python, AI and automation. I also
   <a href="https://github.com/UzairZQ/Chain-Pay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chainpay-dark.svg"><img src="assets/card-chainpay-light.svg" alt="ChainPay: non-custodial crypto wallet prototype with BIP39 and biometric unlock." width="49%"></picture></a>
 </p>
 
-Micro Pharma and MicroSync are private because they run a real business. The other four are open source.
+Micro Pharma and MicroSync are private because a real business runs on them. The other four are open source, so feel free to look around.
 
-### Stack
+### Tools I use
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Stack. Languages: Dart, TypeScript, Python, Kotlin, Java, SQL. Mobile: Flutter, MVVM and Provider, BLoC, Drift, Bluetooth LE, maps and location. Web: Next.js, React, Tailwind CSS, Zod, hexagonal architecture. Data: Supabase, PostgreSQL, Drizzle ORM, Firebase, SQLite. Testing: Vitest, Playwright, flutter_test, JUnit, ESLint boundaries. Delivery: Docker, GitHub Actions, Vercel, pnpm, Turborepo. AI: Gemma on device, Python automation, Claude Code. TypeScript, SQL, the web tools, Supabase, PostgreSQL, Drizzle, Vitest, Playwright, ESLint boundaries, Vercel, pnpm, Turborepo, Python automation and Claude Code are new in 2026." width="100%"></picture>
 
-### Activity
+### My commit graph
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Contribution heatmap for the last 12 months." width="100%"></picture>
 
@@ -33,9 +33,9 @@ Micro Pharma and MicroSync are private because they run a real business. The oth
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" alt="Timeline. 2022: first Flutter app. July 2023: BSc final-year project MicroSync. 2024: Flutter in depth. April 2025: MSc High Integrity Systems in Frankfurt. November 2025: CI/CD and Docker. July 2026: CareerOS and SymSync. September 2026: Werkstudent at Abacus Neo. November 2026: Micro Pharma platform." width="100%"></picture>
 
-### Contact
+### Say hi
 
-I am open to conversations about Flutter, full-stack web and safety-minded software. English C1, German B1, Urdu native.
+I'm always happy to talk about Flutter, web apps or how to keep software from breaking. I speak English (C1), German (B1, still working on it) and Urdu (native).
 
 <p>
   <a href="https://uzairzia.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio at uzairzia.dev"></picture></a>
@@ -44,4 +44,4 @@ I am open to conversations about Flutter, full-stack web and safety-minded softw
   <a href="https://github.com/UzairZQ?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-github-dark.svg"><img src="assets/link-github-light.svg" alt="All repositories"></picture></a>
 </p>
 
-<sub>Every image on this page is an SVG made by <a href="scripts/build.py">scripts/build.py</a>. A GitHub Action rebuilds the hero and the activity chart every day from my contribution calendar.</sub>
+<sub>Fun fact: every image on this page is an SVG made by <a href="scripts/build.py">scripts/build.py</a>. A GitHub Action redraws the hero and the activity chart every morning from my contribution calendar, so the numbers are always current.</sub>
